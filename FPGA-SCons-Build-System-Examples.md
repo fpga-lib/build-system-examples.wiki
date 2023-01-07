@@ -140,18 +140,11 @@ class BuildBase:
  Stage Name             | Function                  | Description
 ------------------------|---------------------------|----------------------
 Настройка путей поиска  | setup_search_paths()      | Формирование списка путей поиска конфигурационных файлов. [Подробнее о правилах поиска конфигурационных файлов](https://github.com/fpga-lib/site_scons/wiki/Build-Variants#____________________________________________).
-Создание списков исходных файлов | add_sources()                  |
- | setup_constr_env()             |
- | add_hls_script_targets()       |
- | add_hls_targets()              |
- | add_ip_targets()               |
- | add_bd_targets()               |
- | add_hdl_params_targets()       |
- | add_tcl_params_targets()       |
- | add_main_targes()              |
- | add_phony_targes()             |
- | setup_explicit_dependensies()  |
- | setup_default_targets()        |
- | define_target_aliases()        |
- | setup_target_help()            |
- | setup_extensions()             |
+Создание списков исходных файлов | add_sources()                  | Формирование внутренних объектов-списков, содержимое которых является зависимостями для различных целей скрипта сценария сборки.
+Настройка сборочного окружения | setup_constr_env()             | Установка значений переменных СО.
+Описание целей  | add_hls_script_targets()<br>add_hls_targets()<br>add_ip_targets()<br>add_bd_targets()<br>add_hdl_params_targets()<br>add_tcl_params_targets()<br>add_main_targes()<br>add_phony_targes() | Описание цепочек целей по зависимостям
+Указание явных зависимостей | setup_explicit_dependensies() | Настройка явных зависимостей для некоторых целей
+Определение целей по умолчанию | setup_default_targets() | Цели по умолчанию — это те, которые собираются когда цели при запуске не указаны явно.
+Описание псевдонимов целей | define_target_aliases() | Псевдонимы целей — это, как правило, более короткие и удобные при запуске из командной строки имена целей.
+Описание справки по запуску | setup_target_help()  | Выводит справку по целям командной строки
+Добавление расширений | setup_extensions()   | Добавление вспомогательных функций таких как: формирование отчёта о предупреждениях, таймингах, утилизации, возможность запуска сторонней программы просмотра логов синтеза и P&R.
