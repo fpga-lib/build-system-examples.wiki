@@ -139,3 +139,19 @@ class BuildBase:
 
  Stage Name             | Function                  | Description
 ------------------------|---------------------------|----------------------
+Настройка путей поиска  | setup_search_paths()      | Формирование списка путей поиска конфигурационных файлов. [Подробнее о правилах поиска конфигурационных файлов](https://github.com/fpga-lib/site_scons/wiki/Build-Variants#____________________________________________).
+Создание списков исходных файлов | add_sources()                  |
+ | setup_constr_env()             |
+ | add_hls_script_targets()       |
+ | add_hls_targets()              |
+ | add_ip_targets()               |
+ | add_bd_targets()               |
+ | add_hdl_params_targets()       |
+ | add_tcl_params_targets()       |
+ | add_main_targes()              |
+ | add_phony_targes()             |
+ | setup_explicit_dependensies()  |
+ | setup_default_targets()        |
+ | define_target_aliases()        |
+ | setup_target_help()            |
+ | setup_extensions()             |
